@@ -39,6 +39,18 @@ project](https://savannah.nongnu.org/projects/git2cl/) and a [GitLab
 git2cl project](https://gitlab.com/jas/git2cl). An old repository is
 still at [http://repo.or.cz/w/git2cl.git].
 
+# Related work
+
+The [gnulib](https://www.gnu.org/software/gnulib/) project offers a
+tool called [gitlog-to-changelog](https://www.gnu.org/software/gnulib/manual/html_node/gitlog_002dto_002dchangelog.html) which is similar.
+
+The `git` tool itself has evolved since `git2cl` was created, and one
+command to achieve somewhat different output would be:
+
+```
+git log --pretty="format:%ad  %aN  <%aE>%n%n%x09* %s%n" --date=short
+```
+
 # Credits
 
 Luis Mondesi contributed several improvements.
