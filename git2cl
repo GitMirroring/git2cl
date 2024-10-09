@@ -1,6 +1,7 @@
 #!/usr/bin/perl
 
 # Copyright (C) 2007-2024 Simon Josefsson <simon@josefsson.org>
+# Copyright (C) 2008-2024 Free Software Foundation, Inc.
 # Copyright (C) 2007 Luis Mondesi <lemsx1@gmail.com>
 #
 # The functions mywrap, last_line_len, wrap_log_entry are derived from
@@ -20,6 +21,8 @@
 #
 # You should have received a copy of the GNU General Public License
 # along with this program.  If not, see <https://www.gnu.org/licenses/>.
+
+my $VERSION = '2024-10-09 21:01'; # UTC
 
 =head1 NAME
 
@@ -381,3 +384,14 @@ if (@date + 0)
     $msg =~ s/[ \t]+\n/\n/g;
     print "\t* $msg\n";
 }
+
+# Local Variables:
+# mode: perl
+# indent-tabs-mode: nil
+# eval: (add-hook 'before-save-hook 'time-stamp nil t)
+# time-stamp-line-limit: 50
+# time-stamp-start: "my $VERSION = '"
+# time-stamp-format: "%:y-%02m-%02d %02H:%02M"
+# time-stamp-time-zone: "UTC0"
+# time-stamp-end: "'; # UTC"
+# End:
