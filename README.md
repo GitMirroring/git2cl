@@ -4,7 +4,7 @@ Convert `git` logs to GNU ChangeLog format.
 
 # License
 
-The git2cl tool is released under the GPLv2+.  See the file
+The git2cl tool is released under the GPLv3+.  See the file
 [COPYING](COPYING) for detailed information.
 
 # Usage
